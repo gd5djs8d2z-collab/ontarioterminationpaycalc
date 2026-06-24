@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Ontario Termination Pay Calculator 2026</title>
+  <meta name="description" content="About the Ontario Termination Pay Calculator — methodology, data sources, and how ESA termination pay and withholding are calculated for 2026.">
+  <link rel="canonical" href="https://ontarioterminationpaycalc.ca/about.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=tp-v1">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍁</text></svg>" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7744853829365165" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="site-logo">
+      <span class="logo-maple">🍁</span>
+      <span class="logo-text">OntarioTermination<span>Pay</span>Calc.ca</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile nav overlay -->
+<div class="mobile-nav-overlay" id="mobile-overlay"></div>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="faq.html">FAQ</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>About This Calculator</h1>
+    <p>Methodology, data sources, and design principles</p>
+  </div>
+</section>
+
+<main class="page-content">
+  <div class="content-col">
+
+    <h2>What This Calculator Does</h2>
+    <p>The Ontario Termination Pay Calculator estimates your minimum ESA termination pay, vacation pay on termination, and CRA withholding on that payout for an Ontario employee in 2026. It shows three separate payout lines — termination pay, vacation pay on termination pay, and unused accrued vacation — as required by the ESA.</p>
+    <p>The calculator supports three wage input modes:</p>
+    <ul>
+      <li><strong>Annual salary:</strong> Weekly wage = annual salary ÷ 52</li>
+      <li><strong>Hourly wage:</strong> Weekly wage = hourly rate × regular weekly hours</li>
+      <li><strong>No regular work week:</strong> Average of regular wages over the prior 12 weeks (excluding weeks where you did not work), as required by ESA s. 57(5)</li>
+    </ul>
+    <p>It also accounts for working notice already provided, mass termination overrides (ESA s. 58), and the benefit continuation obligation.</p>
+
+    <h2>Data Sources — 2026 Rates</h2>
+    <p>All rates are sourced from CRA publications and Ontario ESA legislation, verified for the 2026 tax year:</p>
+    <ul>
+      <li><strong>ESA notice-week table:</strong> 0–8 weeks based on completed years of service (ESA 2000, s. 57)</li>
+      <li><strong>Mass termination:</strong> 8 / 12 / 16 weeks based on headcount (ESA 2000, s. 58)</li>
+      <li><strong>Vacation pay rates:</strong> 4% (< 5 years) or 6% (5+ years) on termination pay (ESA s. 58(4))</li>
+      <li><strong>Federal income tax brackets:</strong> 14% / 20.5% / 26% / 29% / 33%</li>
+      <li><strong>Federal Basic Personal Amount:</strong> $16,452 (max) / $14,829 (min), phased out between $181,440–$258,482</li>
+      <li><strong>Ontario income tax brackets:</strong> 5.05% / 9.15% / 11.16% / 12.16% / 13.16%</li>
+      <li><strong>Ontario Basic Personal Amount:</strong> $12,989</li>
+      <li><strong>Ontario surtax:</strong> 20% above $5,818 / additional 36% above $7,446</li>
+      <li><strong>CPP1:</strong> 5.95% on earnings up to YMPE $74,600; basic exemption $3,500; max $4,230.45</li>
+      <li><strong>CPP2:</strong> 4.00% on earnings between YMPE $74,600 and YAMPE $85,000; max $416.00</li>
+      <li><strong>EI:</strong> employee rate 1.63% on insurable earnings up to $68,900; max $1,123.07</li>
+    </ul>
+    <p>Ontario Health Premium is excluded from all calculations.</p>
+
+    <h2>Calculation Methodology</h2>
+    <h3>Termination Pay — ESA s. 57</h3>
+    <p>Termination pay is calculated as your regular weekly wage multiplied by the number of notice weeks in the ESA table. Only completed years of service count — there is no rounding up for partial years. If you have been employed less than 3 months, the entitlement is zero.</p>
+    <p>Regular wages include base salary or hourly rate × regular hours. They exclude overtime, vacation pay, public holiday pay, premium pay, and severance pay.</p>
+
+    <h3>Vacation Pay on Termination Pay</h3>
+    <p>When employment ends, vacation pay is owed on the termination pay itself at the applicable vacation rate: 4% for employees with less than 5 years of service, or 6% for those with 5 or more years. This is a separate line from termination pay and is never merged into it.</p>
+
+    <h3>Unused Accrued Vacation</h3>
+    <p>Any unused accrued vacation is a separate payout. The calculator accepts a dollar amount you provide. This is displayed as its own line item and is never combined with termination pay or vacation pay on termination pay.</p>
+
+    <h3>Withholding — CRA Bonus Method</h3>
+    <p>Wages in lieu of termination notice are <strong>employment income</strong>, not a retiring allowance. This means CPP and EI both apply, and income tax is calculated using the CRA bonus method (T4032 annualisation). Your termination payout is annualised on top of your regular salary to determine the marginal tax bracket, then the incremental tax on the lump sum is extracted.</p>
+    <p>Source: <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/special-payments/wages-lieu-termination-notice.html" target="_blank" rel="noopener noreferrer">CRA — Wages in lieu of termination notice</a> (updated April 23, 2026).</p>
+
+    <h3>Working Notice Deduction</h3>
+    <p>If your employer provided working notice before the termination date, those weeks are deducted from your ESA notice entitlement. The calculator subtracts working notice weeks from the total notice weeks to arrive at the net termination pay owed.</p>
+
+    <h3>Mass Termination Override (ESA s. 58)</h3>
+    <p>When 50 or more employees are terminated within a 4-week window, standard notice weeks are overridden: 8 weeks for 50–199 employees, 12 weeks for 200–499, and 16 weeks for 500+. This override replaces the standard notice-week table entirely.</p>
+
+    <h3>Ontario Surtax</h3>
+    <p>Ontario surtax is layered on top of basic Ontario income tax: 20% on the amount of Ontario tax exceeding $5,818, plus an additional 36% on the amount exceeding $7,446.</p>
+
+    <h2>What Is Not Included</h2>
+    <ul>
+      <li>Common-law reasonable notice (may be significantly higher than ESA minimums)</li>
+      <li>ESA severance pay (separate entitlement — see <a href="https://ontarioseverancepaycalc.ca">OntarioSeverancePayCalc.ca</a>)</li>
+      <li>Retiring allowance calculations (different CRA category, different tax treatment)</li>
+      <li>Federally regulated employees (governed by the Canada Labour Code)</li>
+      <li>Construction employees (exempt from ESA termination provisions)</li>
+      <li>Ontario Health Premium</li>
+      <li>Employer CPP/EI matching contributions</li>
+      <li>Non-refundable tax credits other than the Basic Personal Amount</li>
+      <li>RRSP, pension, or other deductions from income</li>
+    </ul>
+
+    <h2>Part of the Calc-HQ.ca Network</h2>
+    <p>This calculator is part of the <a href="https://calc-hq.ca/">Calc-HQ.ca</a> network of Canadian tax and payroll calculators. All calculators in the network use CRA-sourced rates and follow CRA-published calculation methodologies.</p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div id="network-footer"></div>
+</footer>
+
+<script>
+(function() {
+  var hamburger = document.querySelector('.hamburger');
+  var mobileNav = document.getElementById('mobile-nav');
+  var overlay = document.getElementById('mobile-overlay');
+  function toggleMenu() {
+    var isOpen = hamburger.classList.toggle('active');
+    mobileNav.classList.toggle('active', isOpen);
+    overlay.classList.toggle('active', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+  function closeMenu() {
+    hamburger.classList.remove('active');
+    mobileNav.classList.remove('active');
+    overlay.classList.remove('active');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  if (hamburger) hamburger.addEventListener('click', toggleMenu);
+  if (overlay) overlay.addEventListener('click', closeMenu);
+  if (mobileNav) mobileNav.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', closeMenu); });
+})();
+</script>
+<script src="js/network.js"></script>
+</body>
+</html>
